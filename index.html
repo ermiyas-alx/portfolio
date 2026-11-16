@@ -7,13 +7,14 @@
     <meta name="keyword" content="Ermiyas Alemayehu, portfolio, software engineering, web developer, HTML">
     <meta name="author" content="Ermiyas Alemayehu">
     <title>Ermiyas Alemayehu | Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
     <header>
         <canvas id="logo" width="120" height="120">Ermiyas Alemayehu logo</canvas>
-        <h1>Ermiyas Alemayehu</h1>
-        <img src="images/profile.jpg" alt="Portrait of Ermiyas Alemayehu smiling"
+        <h1 id="ma_name">Ermiyas Alemayehu</h1>
+        <img id="masta" src="images/profile.jpg" alt="Portrait of Ermiyas Alemayehu smiling"
         title="Ermiyas Alemayehu" width="200" height="200">
         <p>Software Engineering student and aspiring web developer.</p>
 
@@ -28,7 +29,7 @@
         </nav>
 
         <button type="button"
-            onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+            onclick="document.getElementById('hireDialog').showModal()" style="color: rgb(66, 64, 62); background-color: antiquewhite;">Hire me</button>
             
             <dialog id="hireDialog">
                 <h2>Available for internships</h2>
