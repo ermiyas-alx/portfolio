@@ -28,9 +28,9 @@ body {
 }
 
 main {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0.1rem;
 }
 header {
     text-align: center;
@@ -247,7 +247,7 @@ tbody tr:nth-child(even) {
 }
 
 .card:hover {
-    background-color: #5a6b7d;
+    background-color: #8d9eb0;
 }
 
 nav a {
@@ -339,4 +339,28 @@ dialog::backdrop {
 }
 .card:hover img {
     opacity: 1;
+}
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
+.card h3,
+.card details {
+ clear: both; /* start below the floated image */
+}
+.card {
+ overflow: auto; /* the card grows to wrap around its floated image */
+}
+
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+}
+
+audio {
+    margin-left: 10px;
 }
