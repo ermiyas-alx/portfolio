@@ -70,7 +70,7 @@ header nav a:visited {
     color: white; /* beats a:link (11 points) */
     border-color: rgba(255, 255, 255, 0.6);
 }
-   header nav a:hover {
+header nav a:hover {
     background-color: rgba(255, 255, 255, 0.15);
 }
 header .btn {
@@ -163,11 +163,11 @@ code, pre {
     background-attachment: fixed;
 }
 
-nav a {
+nav {
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
-   }
+}
 .card > p {
     color: #5a6b7d;
    }
@@ -247,10 +247,10 @@ tbody tr:nth-child(even) {
 }
 
 .card:hover {
-    background-color: #8d9eb0;
+    background-color: #d1d6db;
 }
 
-nav a {
+nav {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
@@ -363,4 +363,62 @@ pre {
 
 audio {
     margin-left: 10px;
+}
+
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #151310fb;
+    text-align: center;
+    padding: 0.5rem;
+    z-index: 100;
+    
+}
+
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    z-index: 100;
+}
+
+.card {
+    position: relative;
+}
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
+}
+
+
+.thanks-page {
+    position: relative;
+    min-height: 60vh; /* 60% of the window height */
+}
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
+
+nav a:hover {
+    position: relative;
+    top: -3px;
 }

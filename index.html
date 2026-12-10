@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- lab   -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Ermiyas Alemayehu, Software Engineering student and aspiring web developer in Addis.">
@@ -12,22 +13,14 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
-    <header>
+    <header id="top">
         <canvas id="logo" width="120" height="120">Ermiyas Alemayehu logo</canvas>
         <h1 id="ma_name">Ermiyas Alemayehu Demissie</h1>
         <img id="masta" src="images/profile.jpg" alt="Portrait of Ermiyas Alemayehu smiling"
         title="Ermiyas Alemayehu" width="200" height="200">
         <p style="text-align: center;" class="tagline">Software Engineering student and aspiring web developer.</p>
 
-        <nav style="text-align: center;">
-            <a href="#about">About</a> |
-            <a href="#skills">Skills</a> |
-            <a href="#projects">Projects</a> |
-            <a href="#education">Education</a> |
-            <a href="#contact">Contact</a> |
-            <a href="projects.html">All Projects</a>
-     
-        </nav>
+
 
         <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()" style="color: rgb(49, 162, 249);">Hire me</button>
             
@@ -41,6 +34,15 @@
             </dialog>
         
     </header>
+    <nav style="text-align: center;">
+        <a href="#about">About</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#education">Education</a> |
+        <a href="#contact">Contact</a> |
+        <a href="projects.html">All Projects</a>
+ 
+    </nav>
     <main>
     <section id="about">
         <h2>About Me</h2>
@@ -188,7 +190,7 @@
         </article>
 
         <article class="card">
-            <h3>A Password Generator</h3>
+            <h3>A Password Generator <span class="badge">New</span></h3>
             <p>Console based python program that generates a strong password.</p>
             <img src="images/paswd-generator.png" alt="Screenshot of the the Password Generator Terminal" width="400" height="250">
         </article>
@@ -199,7 +201,7 @@
                 Later I wrote this loop:</p>
             <pre><code>for i in range(3):
                 print("Hello", i)
-                # this loop prints a greeting three times, once for each
+                # Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente rerum est perferendis animi, magni eaque corporis assumenda pariatur, dolorem iusto iste hic excepturi accusantium dolorum, dolore perspiciatis. Est, amet eligendi. this loop prints a greeting three times, once for each
 value of i
             </code></pre>
 
@@ -399,5 +401,6 @@ value of i
         ctx.textBaseline = "middle";
         ctx.fillText("EA", 60, 62);
     </script>
+    <a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
