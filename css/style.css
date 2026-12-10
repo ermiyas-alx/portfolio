@@ -6,7 +6,7 @@
 */
 
 * {
-    box-sizing: border-box; /* width includes padding and border */
+    box-sizing: border-box;
 }
 
 html {
@@ -35,39 +35,54 @@ main {
 header {
     text-align: center;
     padding: 2rem 1rem;
+    background-image: url("../images/pattern.png"),
+    linear-gradient(135deg, #2a0101, #020202);
+    color: white;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    padding-left: 50px;
+    padding-right: 6rem ;
 }
 footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 0.25rem 0;
 }
 
 #logo,
 header img {
  display: block;
- margin: 0 auto 1rem;
+ margin: 0;
 }
 
 header img {
  border: 4px solid white;
- border-radius: 50%; /* rounds the corners into a circle */
+ border-radius: 50%; 
 }
 
-header {
-    background-image: url("../images/pattern.png"),
-    linear-gradient(135deg, #2a0101, #020202);
-    color: white;
-}
+
 
 header h1 {
-    color: white; /* beats h1 (1 point) */
+    color: white; 
 }
 header .tagline {
-    color: rgba(255, 255, 255, 0.85); /* 85% white */
+    color: rgba(255, 255, 255, 0.85); 
 }
 header nav a:link,
 header nav a:visited {
-    color: white; /* beats a:link (11 points) */
+    color: white;
     border-color: rgba(255, 255, 255, 0.6);
 }
 header nav a:hover {
@@ -91,6 +106,14 @@ h1 {
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0);
 }
 
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+ text-align: left;
+}
+.hero-text h1 {
+ margin: 0 0 0.5rem;
+}
 
 #masta, #ma_name {
     display: block;
@@ -139,7 +162,7 @@ code, pre {
 .btn {
     background-color: #34485f;
     color: rgb(237, 235, 243);
-    font-family: inherit; /* buttons do not inherit fonts by default */
+    font-family: inherit; 
     font-size: 1rem;
     border: none;
     cursor: pointer;
@@ -241,7 +264,7 @@ a:active { color: #b03a2e; }
 ol li:first-child {
     font-weight: 600;
 }
-   /* striped table rows */
+   
 tbody tr:nth-child(even) {
     background-color: #eef2f7;
 }
@@ -331,7 +354,7 @@ footer {
     color: rgba(255, 255, 255, 0.8);
 }
 dialog::backdrop {
-    background-color: rgba(11, 45, 85, 0.6); /* blue-tinted dimming */
+    background-color: rgba(11, 45, 85, 0.6); 
 }
 
 .card img {
@@ -348,10 +371,10 @@ dialog::backdrop {
 }
 .card h3,
 .card details {
- clear: both; /* start below the floated image */
+ clear: both; 
 }
 .card {
- overflow: auto; /* the card grows to wrap around its floated image */
+ overflow: auto; 
 }
 
 pre {
@@ -372,7 +395,10 @@ body > nav {
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
-    
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+        
 }
 
 a.back-to-top {
@@ -403,7 +429,7 @@ a.back-to-top {
 
 .thanks-page {
     position: relative;
-    min-height: 60vh; /* 60% of the window height */
+    min-height: 60vh; 
 }
 .thanks-box {
     position: absolute;
@@ -421,4 +447,16 @@ a.back-to-top {
 nav a:hover {
     position: relative;
     top: -3px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
 }

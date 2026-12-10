@@ -15,9 +15,10 @@
 <body>
     <header id="top">
         <canvas id="logo" width="120" height="120">Ermiyas Alemayehu logo</canvas>
-        <h1 id="ma_name">Ermiyas Alemayehu Demissie</h1>
         <img id="masta" src="images/profile.jpg" alt="Portrait of Ermiyas Alemayehu smiling"
         title="Ermiyas Alemayehu" width="200" height="200">
+       <div class="hero-text"> 
+        <h1 id="ma_name">Ermiyas Alemayehu Demissie</h1>
         <p style="text-align: center;" class="tagline">Software Engineering student and aspiring web developer.</p>
 
 
@@ -32,7 +33,7 @@
                 <button type="button" 
                 onclick="document.getElementById('hireDialog').close()">Close</button>
             </dialog>
-        
+        </div>
     </header>
     <nav style="text-align: center;">
         <a href="#about">About</a> |
@@ -116,24 +117,25 @@
         </dl> 
 
         <h3>Skill Levels</h3>
-        <p>
-        <label for="lvl-html">HTML</label>
-        <meter id="lvl-html" value="0.7" min="0" max="1">70%</meter>
-        </p>
-        <p>
-        <label for="lvl-python">Python</label>
-        <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-        </p>
-        <p>
-        <label for="lvl-js">JavaScript</label>
-        <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7"
-        optimum="1">20%</meter>
-        </p>
-        <p>
-        <label for="lvl-c++">C++</label>
-        <meter value="0.4" id="lvl-c++" min="0" max="1" low="0.3" high="0.7">40%</meter>
-        </p>
-
+        <div class="skill-lvl">
+            <p>
+            <label for="lvl-html">HTML</label>
+            <meter id="lvl-html" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <p>
+            <label for="lvl-python">Python</label>
+            <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <p>
+            <label for="lvl-js">JavaScript</label>
+            <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7"
+            optimum="1">20%</meter>
+            </p>
+            <p>
+            <label for="lvl-c++">C++</label>
+            <meter value="0.4" id="lvl-c++" min="0" max="1" low="0.3" high="0.7">40%</meter>
+            </p>
+        </div>
         <canvas id="skills" width="300" height="150">Skills bar chart</canvas>
 
     <script>
@@ -286,14 +288,16 @@ value of i
     
     <section id="contact">
             <h2>Contact</h2>
+
             <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+        <div class="contact-links">
             <p>Email: <a href="mailto:ermiyas.alemayehu@aastustudent.edu.et">ermiyas.alemayehu@aastustudent.edu.et</a></p>
             <p>Phone: <a href="tel:+251983222630">+251&nbsp;983&nbsp;222&nbsp;630</a></p>
             <p>GitHub: <a href="https://github.com/ermiyas-alx">github.com/ermiyas-alx</a></p>
             <p>LinkedIn: <a
             href="https://www.linkedin.com/in/eermi-ale-a36354253">linkedin.com/in/eermi-ale</a></p>
             <p><a href="files/cv.pdf" Download>Download my <abbr title="Curriculum Vitae"></abbr>CV (PDF)</a></p>
-
+        </div>
             <h3>Connect with me</h3>
             <img src="images/connect-banner.png" usemap="#connectmap"
             alt="Connect banner: GitHub, LinkedIn, Email" width="600" height="200">
