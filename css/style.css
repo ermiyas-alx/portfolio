@@ -1,9 +1,18 @@
-/* Palette
- Primary #1f5fa8 (blue, same as the logo)
- Dark #22313f (text)
- Accent hsl(37, 91%, 55%) (orange)
- Light #f4f6f9 (page background)
-*/
+/* ---------- Variables ---------- */
+:root {
+    --primary: #1f5fa8;
+    --primary-dark: #0b2d55;
+    --accent: hsl(37, 91%, 55%);
+    --text: #22313f;
+    --muted: #5a6b7d;
+    --bg: #f4f6f9;
+    --surface: white;
+    --border: #d5dde8;
+    --overlay: rgba(255, 255, 255, 0.88);
+    --glow: #fff3dc;
+    --space: 1rem;
+    --radius: 0.5rem;
+  }
 
 * {
     box-sizing: border-box;
@@ -15,11 +24,11 @@ html {
 
 
 body {
-    background-color: rgb(239, 240, 240);
+    background-color: var(--bg);
     font-family: 'Poppins';
     font-size: 1rem;
     line-height: 1.6;
-    color: #22313f;
+    color: var(--text);
     margin: 0;
 }
 
@@ -30,8 +39,9 @@ body {
 main {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 0.1rem;
+    padding: 0 var(--space);
 }
+
 header {
     text-align: center;
     padding: 2rem 1rem;
@@ -156,9 +166,10 @@ code, pre {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+    color: var(--muted);
     letter-spacing: 1px;
-   }
+}
+
 .btn {
     background-color: #34485f;
     color: rgb(237, 235, 243);
@@ -171,16 +182,16 @@ code, pre {
     background-color: #5a6b7d;
    }
 .card {
-    background-color: rgba(255, 255, 255, 0.432);
+    background-color: var(--surface);
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     border-left: 4px;
-   }
+}
 
 #contact {
     background-color: #d8e0dd;
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)), url("../images/contact-bg.jpg");
+    background-image: linear-gradient(var(--overlay), var(--overlay)), url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -191,9 +202,11 @@ nav {
     text-transform: uppercase;
     font-size: 0.9rem;
 }
+
 .card > p {
-    color: #5a6b7d;
-   }
+    color: var(--muted);
+}
+
 h2 + p {
     font-size: 1.1rem;
    }
@@ -213,6 +226,8 @@ textarea {
  border: 2px solid #829dbb;
  font-family: inherit;
  font-size: 1rem;
+ background-color: var(--surface);
+ color: var(--text);
 }
 
 bbr[title] {
@@ -329,8 +344,9 @@ textarea {
 
 table {
     border-collapse: collapse; 
-    background-color: white;
+    background-color: var(--surface);
 }
+
 th,
 td {
     border: 1px solid #c5d0de;
@@ -347,12 +363,14 @@ ul ul {
 
 
 aside {
-    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+    background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
 }
+
 footer {
     background-color: #22313f;
     color: rgba(255, 255, 255, 0.8);
 }
+
 dialog::backdrop {
     background-color: rgba(11, 45, 85, 0.6); 
 }
@@ -431,6 +449,7 @@ a.back-to-top {
     position: relative;
     min-height: 60vh; 
 }
+
 .thanks-box {
     position: absolute;
     top: 50%;
@@ -439,8 +458,8 @@ a.back-to-top {
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     text-align: center;
 }
 
@@ -454,11 +473,12 @@ nav a:hover {
     flex-wrap: wrap;
     gap: 0.75rem;
 }
+
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
 .skill-lvl label,
