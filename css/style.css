@@ -513,3 +513,150 @@ dl {
 dd {
     margin-left: 0;
 }
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+fieldset {
+    min-width: 0;
+}
+
+table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    #logo,
+    header img {
+        margin: 0 auto;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 0 0.75rem;
+    }
+
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem 0;
+    }
+
+    body > nav {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+    }
+
+    .contact-links {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #4a9eff;
+        --primary-dark: #0b2d55;
+        --accent: hsl(37, 91%, 55%);
+        --text: #e4e9f0;
+        --muted: #a0aec0;
+        --bg: #121212;
+        --surface: #1e1e1e;
+        --border: #3a3a3a;
+        --overlay: rgba(18, 18, 18, 0.88);
+        --glow: #2a1f0a;
+    }
+
+    body {
+        background-color: var(--bg);
+        color: var(--text);
+    }
+
+    header {
+        background-image: url("../images/pattern.png"),
+        linear-gradient(135deg, #0a0a0a, #000000);
+    }
+
+    #contact {
+        background-color: #1a1a1a;
+    }
+
+    .btn {
+        background-color: var(--primary);
+        color: white;
+    }
+
+    .btn-secondary {
+        background-color: #444;
+        color: white;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    select,
+    textarea {
+        background-color: var(--surface);
+        color: var(--text);
+        border-color: var(--border);
+    }
+
+    .thanks-box {
+        background-color: var(--surface);
+        color: var(--text);
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #2a2a2a;
+    }
+
+    pre {
+        background-color: #0a0a0a;
+        color: #e4e9f0;
+    }
+}
