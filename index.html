@@ -74,146 +74,145 @@
 
     <section id="skills">
         <h2>Skills</h2>
-        <ul>
-            <li>Programming Languages
-                <ul type="square">
-                    <li>Python</li>
-                    <li>C++</li>
-                    <li>Java</li>
-                </ul>
-            </li>
-            <li>Web Development
-                <ul type="circle">
-                    <li><abbr title="HyperText Markup Language"></abbr>HTML</li>
-                    <li>CSS (learning)</li>
-                    <li>JavaScript (next)</li>
-                </ul>
-            </li>
-            <li>Soft Skills
+        <div class="skills-grid">
+            <div>
                 <ul>
-                    <li>Teamwork</li>
-                    <li>Presenting</li>
+                    <li>Programming Languages
+                        <ul type="square">
+                            <li>Python</li>
+                            <li>C++</li>
+                            <li>Java</li>
+                        </ul>
+                    </li>
+                    <li>Web Development
+                        <ul type="circle">
+                            <li><abbr title="HyperText Markup Language"></abbr>HTML</li>
+                            <li>CSS (learning)</li>
+                            <li>JavaScript (next)</li>
+                        </ul>
+                    </li>
+                    <li>Soft Skills
+                        <ul>
+                            <li>Teamwork</li>
+                            <li>Presenting</li>
+                        </ul>
+                    </li>
                 </ul>
-            </li>
-        </ul>
+            </div>
+            <div>
+                <h3>Skill Levels</h3>
+                <div class="skill-lvl">
+                    <p>
+                        <label for="lvl-html">HTML</label>
+                        <meter id="lvl-html" value="0.7" min="0" max="1">70%</meter>
+                    </p>
+                    <p>
+                        <label for="lvl-python">Python</label>
+                        <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+                    </p>
+                    <p>
+                        <label for="lvl-js">JavaScript</label>
+                        <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7"
+                        optimum="1">20%</meter>
+                    </p>
+                    <p>
+                        <label for="lvl-c++">C++</label>
+                        <meter value="0.4" id="lvl-c++" min="0" max="1" low="0.3" high="0.7">40%</meter>
+                    </p>
+                </div>
+                <canvas id="skills" width="300" height="150">Skills bar chart</canvas>
+                <script>
+                    const canva = document.getElementById('skills');
+                    const cotx = canva.getContext('2d');
 
-        <h3>My Learning Roadmap</h3>
-        <ol type="I">
-        <li>HTML structure and content</li>
-        <li>CSS layout and design</li>
-        <li>JavaScript and the DOM</li>
-        <li>PHP and databases</li>
-        <li>Deploy my portfolio online</li>
-        </ol>
+                    cotx.fillStyle = "#1f5fa8";
+                    cotx.fillRect(15, 46, 40, 84);
 
-        <h3>Tools I Use</h3>
-        <dl>
-        <dt>VS Code</dt>
-        <dd>The code editor I use for every lab.</dd>
-        <dt>Chrome DevTools</dt>
-        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-        <dt>Git and GitHub</dt>
-        <dd>Saves versions of my code and shares my projects online.</dd>
-        </dl> 
+                    cotx.fillStyle = "#1f5fa8";
+                    cotx.fillRect(85, 46, 40, 84);
 
-        <h3>Skill Levels</h3>
-        <div class="skill-lvl">
-            <p>
-            <label for="lvl-html">HTML</label>
-            <meter id="lvl-html" value="0.7" min="0" max="1">70%</meter>
-            </p>
-            <p>
-            <label for="lvl-python">Python</label>
-            <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-            </p>
-            <p>
-            <label for="lvl-js">JavaScript</label>
-            <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7"
-            optimum="1">20%</meter>
-            </p>
-            <p>
-            <label for="lvl-c++">C++</label>
-            <meter value="0.4" id="lvl-c++" min="0" max="1" low="0.3" high="0.7">40%</meter>
-            </p>
+                    cotx.fillStyle = "#1f5fa8";
+                    cotx.fillRect(155, 106, 40, 24);
+
+                    cotx.fillStyle = "#1f5fa8";
+                    cotx.fillRect(225, 82, 40, 48);
+
+                    cotx.fillStyle = "black";
+                    cotx.font = "10px Arial";
+                    cotx.textAlign = "center";
+
+                    cotx.fillText("HTML", 35, 145);
+                    cotx.fillText("Python", 105, 145);
+                    cotx.fillText("JavaScript", 175, 145);
+                    cotx.fillText("C++", 245, 145);
+                </script>
+            </div>
+            <div>
+                <h3>My Learning Roadmap</h3>
+                <ol type="I">
+                    <li>HTML structure and content</li>
+                    <li>CSS layout and design</li>
+                    <li>JavaScript and the DOM</li>
+                    <li>PHP and databases</li>
+                    <li>Deploy my portfolio online</li>
+                </ol>
+            </div>
+            <div>
+                <h3>Tools I Use</h3>
+                <dl>
+                    <dt>VS Code</dt>
+                    <dd>The code editor I use for every lab.</dd>
+                    <dt>Chrome DevTools</dt>
+                    <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+                    <dt>Git and GitHub</dt>
+                    <dd>Saves versions of my code and shares my projects online.</dd>
+                </dl>
+            </div>
         </div>
-        <canvas id="skills" width="300" height="150">Skills bar chart</canvas>
-
-    <script>
-        const canva = document.getElementById('skills');
-        const cotx = canva.getContext('2d');
-
-        // 1. HTML bar (70%)
-        cotx.fillStyle = "#1f5fa8";
-        cotx.fillRect(15, 46, 40, 84);
-
-        // 2. Python bar (70%)
-        cotx.fillStyle = "#1f5fa8";
-        cotx.fillRect(85, 46, 40, 84);
-
-        // 3. JavaScript bar (20%)
-        cotx.fillStyle = "#1f5fa8";
-        cotx.fillRect(155, 106, 40, 24);
-
-        // 4. C++ bar (40%)
-        cotx.fillStyle = "#1f5fa8";
-        cotx.fillRect(225, 82, 40, 48);
-
-        // 5. Skill names under each bar
-        cotx.fillStyle = "black";
-        cotx.font = "10px Arial";
-        cotx.textAlign = "center";
-
-        cotx.fillText("HTML", 35, 145);
-        cotx.fillText("Python", 105, 145);
-        cotx.fillText("JavaScript", 175, 145);
-        cotx.fillText("C++", 245, 145);
-    </script>
     </section>
-
     <section id="projects">
 
         <h2>Projects</h2>
-        <article class="card">
-            <h3>Simple Calculator</h3>
-            <p>A calculator that adds, subtracts, multiplies and divides.</p>
-            <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
-            <p>A calculator that adds, subtracts, multiplies and divides.</p>
-        </article>
-        <article class="card">
-            <h3>Library Management System</h3>
-            <p>A console program for borrowing and returning books.</p>
-            <img src="images/project-library.png" alt="Screenshot of the Libray Management System Main menu" width="400" height="250">
-        </article>    
-
-        <article class="card">
-            <h3>A Terminal Based Tic-Tac-Toe Game</h3>
-            <p>A console based tic-tac-toe two player game.</p> 
-            <img src="images/Tic-Tac-Toe.png" alt="Screenshot of the tic-tac-toe game." width="400" height="250">
-        </article>
-
-        <article class="card">
-            <h3>A Password Generator <span class="badge">New</span></h3>
-            <p>Console based python program that generates a strong password.</p>
-            <img src="images/paswd-generator.png" alt="Screenshot of the the Password Generator Terminal" width="400" height="250">
-        </article>
-
-        <article>
-            <h3>My First Program</h3>
-            <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>.
-                Later I wrote this loop:</p>
-            <pre><code>for i in range(3):
+        <div class="project-grid">
+            <article class="card">
+                <h3>Simple Calculator</h3>
+                <p>A calculator that adds, subtracts, multiplies and divides.</p>
+                <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
+                <p>A calculator that adds, subtracts, multiplies and divides.</p>
+            </article>
+            <article class="card">
+                <h3>Library Management System</h3>
+                <p>A console program for borrowing and returning books.</p>
+                <img src="images/project-library.png" alt="Screenshot of the Libray Management System Main menu" width="400" height="250">
+            </article>
+            <article class="card">
+                <h3>A Terminal Based Tic-Tac-Toe Game</h3>
+                <p>A console based tic-tac-toe two player game.</p>
+                <img src="images/Tic-Tac-Toe.png" alt="Screenshot of the tic-tac-toe game." width="400" height="250">
+            </article>
+            <article class="card">
+                <h3>A Password Generator <span class="badge">New</span></h3>
+                <p>Console based python program that generates a strong password.</p>
+                <img src="images/paswd-generator.png" alt="Screenshot of the the Password Generator Terminal" width="400" height="250">
+            </article>
+            <article class="card">
+                <h3>My First Program</h3>
+                <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>.
+                    Later I wrote this loop:</p>
+                <pre><code>for i in range(3):
                 print("Hello", i)
                 # Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente rerum est perferendis animi, magni eaque corporis assumenda pariatur, dolorem iusto iste hic excepturi accusantium dolorum, dolore perspiciatis. Est, amet eligendi. this loop prints a greeting three times, once for each
 value of i
             </code></pre>
 
-            <p>The first thing I wrote in C++ was <code>cout &lt;&lt; "Hello World" &lt;&lt; endl;</code>.
-            Later I wrote this loop:</p>
-            <pre><code>for(int i = 0; i &lt; 5; i++){
+                <p>The first thing I wrote in C++ was <code>cout &lt;&lt; "Hello World" &lt;&lt; endl;</code>.
+                Later I wrote this loop:</p>
+                <pre><code>for(int i = 0; i &lt; 5; i++){
                 cout &lt;&lt; i &lt;&lt; endl;
             }
             </code></pre>
-        </article>
+            </article>
+        </div>
         <p><a href="projects.html">See all my projects →</a></p>
     </section>
 
